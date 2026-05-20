@@ -1,0 +1,6 @@
+| Component         | Pin Name          | ESP32 GPIO                           |
+| ----------------- | ----------------- | ------------------------------------ |
+| **Flow Sensor**   | `FLOW_SENSOR_PIN` | **GPIO 27**                          |
+| **Relay Valve**   | `RELAY_PIN`       | **GPIO 14**                          |
+| **Manual Switch** | `SWITCH_PIN`      | **GPIO 26**                          |
+| **OLED Display**  | Uses I2C (`Wire`) | **GPIO 21 (SDA)**, **GPIO 22 (SCL)** |

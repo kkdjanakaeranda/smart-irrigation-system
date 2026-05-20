@@ -1,0 +1,10 @@
+| **Pin** | **Define Name**   | **Function**                                             |
+| ------- | ----------------- | -------------------------------------------------------- |
+| `4`     | `DHTPIN`          | Data pin for the **DHT22** temperature & humidity sensor |
+| `16`    | `TRIG_PIN`        | Trigger pin for the **ultrasonic sensor** (distance)     |
+| `17`    | `ECHO_PIN`        | Echo pin for the **ultrasonic sensor** (distance)        |
+| `27`    | `FLOW_SENSOR_PIN` | Input from **YF-S201** flow sensor (pulses)              |
+| `26`    | `VALVE_PIN`       | Controls the **solenoid valve** (relay or MOSFET)        |
+| `25`    | `BUTTON_PIN`      | Input from **push button** to toggle the valve           |
+| `21`    | —                 | **I2C SDA** for OLED display                             |
+| `22`    | —                 | **I2C SCL** for OLED display                             |
